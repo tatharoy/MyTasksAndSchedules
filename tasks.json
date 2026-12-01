@@ -74,22 +74,6 @@
       "completedAt": null
     },
     {
-      "id": "61a2016d-3119-4604-9e14-f9373c29d7d2",
-      "title": "clean up old stories in jira",
-      "notes": "",
-      "tagId": "client",
-      "dueDate": null,
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "isFollowUp": false,
-      "completionComment": null,
-      "urgent": true,
-      "important": false,
-      "completed": true,
-      "createdAt": "2026-08-18T18:14:35.209Z",
-      "completedAt": "2026-08-31T19:14:53.122Z"
-    },
-    {
       "id": "7b8e0f1b-ee0d-4151-b602-61ca14544335",
       "title": "connect with Maxwell Kruger on Cloud Natve App modernization",
       "notes": "",
@@ -336,24 +320,6 @@
       "completedAt": null
     },
     {
-      "id": "763f6071-e825-4689-9962-067562db2519",
-      "title": "FBAR for 2023, 2024 and 2025",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": null,
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": true,
-      "createdAt": "2026-08-27T16:54:42.645Z",
-      "completedAt": "2026-08-31T14:25:57.391Z"
-    },
-    {
       "id": "0c7cc735-864e-48ae-849f-a597cbd81342",
       "title": "view AAH recording and try it out",
       "notes": "",
@@ -465,24 +431,6 @@
       "completedAt": "2026-09-25T04:04:20.495Z"
     },
     {
-      "id": "cdda6022-8f4e-4ced-bfd2-68b3a9cf9eff",
-      "title": "cancel doordash",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": "2026-08-31",
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": true,
-      "createdAt": "2026-08-31T17:28:06.288Z",
-      "completedAt": "2026-08-31T17:28:09.789Z"
-    },
-    {
       "id": "b460fa22-999a-4275-8ded-2fd14a1418eb",
       "title": "create app which gives which credit card has offers for which stores",
       "notes": "",
@@ -501,24 +449,6 @@
       "completedAt": null
     },
     {
-      "id": "8bd4836e-1874-4454-836c-a774ac049152",
-      "title": "book sunu nigam concert parking",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": null,
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": true,
-      "createdAt": "2026-08-31T18:10:11.882Z",
-      "completedAt": "2026-08-31T18:10:21.652Z"
-    },
-    {
       "id": "e65411da-fda6-4661-a0b7-6bbcfb1fcac9",
       "title": "Work on PR for September/2025",
       "notes": "tone should be confidential stuff, generic names , not a marketing article , nothing that the",
@@ -535,24 +465,6 @@
       "completed": true,
       "createdAt": "2026-08-31T18:57:34.562Z",
       "completedAt": "2026-09-12T19:59:05.793Z"
-    },
-    {
-      "id": "f36e1bc8-f4a0-433d-bbd3-64f4ae3f3744",
-      "title": "Verify PR for August",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": "2026-08-31",
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": true,
-      "createdAt": "2026-08-31T19:05:32.506Z",
-      "completedAt": "2026-08-31T19:14:47.255Z"
     },
     {
       "id": "7d6bf25d-9329-40b2-8160-93662b4a4a09",
