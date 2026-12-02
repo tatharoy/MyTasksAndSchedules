@@ -234,22 +234,6 @@
       "completedAt": "2026-10-25T17:45:59.020Z"
     },
     {
-      "id": "5279cfbd-fbe7-41d2-b23e-91b971d29522",
-      "title": "add all the expenses for the camping trip",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": null,
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "isFollowUp": false,
-      "completionComment": null,
-      "urgent": true,
-      "important": false,
-      "completed": true,
-      "createdAt": "2026-08-25T17:21:24.080Z",
-      "completedAt": "2026-09-03T13:56:47.117Z"
-    },
-    {
       "id": "51cc17d7-65d2-452d-b75b-c436f8964002",
       "title": "read the inter company transfer policy",
       "notes": "",
@@ -591,24 +575,6 @@
       "completed": false,
       "createdAt": "2026-09-02T16:36:30.445Z",
       "completedAt": null
-    },
-    {
-      "id": "83dc52af-d3a1-4e4d-a4ca-fd626512af6a",
-      "title": "call Capital One on not 5X",
-      "notes": "",
-      "tagId": "personal",
-      "dueDate": "2026-09-03",
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": true,
-      "createdAt": "2026-09-03T13:58:38.291Z",
-      "completedAt": "2026-09-03T14:10:49.653Z"
     },
     {
       "id": "a7f3382e-01f6-4f09-a08a-a81360ac5898",
