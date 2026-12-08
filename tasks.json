@@ -716,7 +716,7 @@
       "isFollowUp": false,
       "followUpComments": [],
       "completionComment": null,
-      "urgent": true,
+      "urgent": false,
       "important": false,
       "completed": false,
       "createdAt": "2026-09-12T20:02:30.265Z",
