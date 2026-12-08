@@ -1207,6 +1207,30 @@
       "completed": false,
       "createdAt": "2026-12-08T00:35:28.824Z",
       "completedAt": null
+    },
+    {
+      "id": "a126f7a2-36a8-4f4c-8f40-20623ce6b5ae",
+      "title": "clothes wash n put that closet",
+      "notes": "",
+      "tagId": "personal",
+      "dueDate": null,
+      "recurrence": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          1
+        ]
+      },
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": false,
+      "createdAt": "2026-12-08T00:37:09.359Z",
+      "completedAt": null
     }
   ]
 }
