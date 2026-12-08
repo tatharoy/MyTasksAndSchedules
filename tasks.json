@@ -1253,7 +1253,7 @@
     {
       "id": "b14f6c6b-49fa-4317-81df-acb0e11449fc",
       "title": "IP Sprint Items",
-      "notes": "Few items - automated api testing - check logs using dtctl - include kafka integration as well",
+      "notes": "Few items - automated api testing - check logs using dtctl - include kafka integration as well. development harness for tech curerency items and automated PRs",
       "tagId": "client",
       "dueDate": "2026-12-11",
       "recurrence": null,
