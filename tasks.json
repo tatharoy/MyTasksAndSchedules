@@ -1267,6 +1267,24 @@
       "completed": false,
       "createdAt": "2026-12-08T18:25:23.206Z",
       "completedAt": null
+    },
+    {
+      "id": "782ff283-328a-46e5-ad88-3e65b0997714",
+      "title": "winterize gutlis room",
+      "notes": "",
+      "tagId": "personal",
+      "dueDate": "2026-12-10",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": true,
+      "important": true,
+      "completed": false,
+      "createdAt": "2026-12-08T18:30:38.102Z",
+      "completedAt": null
     }
   ]
 }
