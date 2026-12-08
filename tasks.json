@@ -1249,6 +1249,24 @@
       "completed": false,
       "createdAt": "2026-12-08T15:23:53.174Z",
       "completedAt": null
+    },
+    {
+      "id": "b14f6c6b-49fa-4317-81df-acb0e11449fc",
+      "title": "IP Sprint Items",
+      "notes": "Few items - automated api testing - check logs using dtctl - include kafka integration as well",
+      "tagId": "client",
+      "dueDate": "2026-12-11",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": false,
+      "createdAt": "2026-12-08T18:25:23.206Z",
+      "completedAt": null
     }
   ]
 }
