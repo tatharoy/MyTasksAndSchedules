@@ -1231,6 +1231,24 @@
       "completed": false,
       "createdAt": "2026-12-08T00:37:09.359Z",
       "completedAt": null
+    },
+    {
+      "id": "a11c4abe-f2d4-4e29-adff-68207e96f2a2",
+      "title": "final snapshots",
+      "notes": "",
+      "tagId": "deloitte",
+      "dueDate": "2026-12-11",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": false,
+      "createdAt": "2026-12-08T15:23:53.174Z",
+      "completedAt": null
     }
   ]
 }
