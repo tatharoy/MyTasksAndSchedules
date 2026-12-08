@@ -1153,6 +1153,24 @@
       "completed": false,
       "createdAt": "2026-11-24T15:51:31.975Z",
       "completedAt": null
+    },
+    {
+      "id": "682802c2-8b43-4b2f-bea1-ee205ee4d697",
+      "title": "complete FCNR check with CMD",
+      "notes": "",
+      "tagId": "deloitte",
+      "dueDate": "2026-12-11",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": false,
+      "important": true,
+      "completed": false,
+      "createdAt": "2026-12-08T00:34:26.793Z",
+      "completedAt": null
     }
   ]
 }
