@@ -1094,7 +1094,7 @@
       "isFollowUp": false,
       "followUpComments": [],
       "completionComment": null,
-      "urgent": false,
+      "urgent": true,
       "important": true,
       "completed": false,
       "createdAt": "2026-12-08T00:35:28.824Z",
