@@ -1138,9 +1138,9 @@
       "completionComment": null,
       "urgent": null,
       "important": null,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-08T15:23:53.174Z",
-      "completedAt": null
+      "completedAt": "2026-12-14T01:06:24.845Z"
     },
     {
       "id": "b14f6c6b-49fa-4317-81df-acb0e11449fc",
@@ -1156,9 +1156,9 @@
       "completionComment": null,
       "urgent": null,
       "important": null,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-08T18:25:23.206Z",
-      "completedAt": null
+      "completedAt": "2026-12-14T01:06:26.822Z"
     },
     {
       "id": "782ff283-328a-46e5-ad88-3e65b0997714",
