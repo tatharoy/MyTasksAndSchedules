@@ -1042,9 +1042,9 @@
       "completionComment": null,
       "urgent": false,
       "important": true,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-08T00:34:26.793Z",
-      "completedAt": null
+      "completedAt": "2026-12-15T15:36:15.636Z"
     },
     {
       "id": "a14ce974-ce6f-44dc-a7ba-026f93551394",
