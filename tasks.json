@@ -1159,6 +1159,24 @@
       "completed": false,
       "createdAt": "2026-12-08T18:30:38.102Z",
       "completedAt": null
+    },
+    {
+      "id": "eb119427-4e44-43e1-81e0-e6f64b2b6f36",
+      "title": "create chase account",
+      "notes": "",
+      "tagId": "personal",
+      "dueDate": null,
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": false,
+      "createdAt": "2026-12-15T07:05:15.640Z",
+      "completedAt": null
     }
   ]
 }
