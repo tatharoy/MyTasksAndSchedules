@@ -1078,9 +1078,9 @@
       "completionComment": null,
       "urgent": true,
       "important": true,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-08T00:35:28.824Z",
-      "completedAt": null
+      "completedAt": "2026-12-15T05:32:41.603Z"
     },
     {
       "id": "a126f7a2-36a8-4f4c-8f40-20623ce6b5ae",
