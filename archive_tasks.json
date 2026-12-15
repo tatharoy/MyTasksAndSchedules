@@ -555,6 +555,24 @@
       "completed": true,
       "createdAt": "2026-09-14T17:56:38.258Z",
       "completedAt": "2026-09-14T19:20:17.268Z"
+    },
+    {
+      "id": "11dab836-e332-498c-a7eb-1c86319f9afe",
+      "title": "Conference Peer Review",
+      "notes": "this will come from Springer conference in September , at a time 10 papers , for 1 month. September judging, Keynote speaker will have to do , keynote speaker $650. conf paper $45*10. Personal journal directly",
+      "tagId": "personal",
+      "dueDate": null,
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": true,
+      "important": true,
+      "completed": true,
+      "createdAt": "2026-08-31T19:54:31.099Z",
+      "completedAt": "2026-09-15T17:41:06.088Z"
     }
   ]
 }
