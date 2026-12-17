@@ -1159,6 +1159,30 @@
       "completed": false,
       "createdAt": "2026-12-15T15:33:10.022Z",
       "completedAt": null
+    },
+    {
+      "id": "7d455023-12ad-4efc-a5ef-e1c3c999be05",
+      "title": "Update bi Weekly Leadership Status",
+      "notes": "update the status",
+      "tagId": "client",
+      "dueDate": null,
+      "recurrence": {
+        "frequency": "biweekly",
+        "daysOfWeek": [
+          2
+        ],
+        "anchorDate": "2026-12-15"
+      },
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": false,
+      "createdAt": "2026-12-17T19:53:21.232Z",
+      "completedAt": null
     }
   ]
 }
