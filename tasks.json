@@ -1201,6 +1201,24 @@
       "completed": false,
       "createdAt": "2026-12-17T19:54:10.935Z",
       "completedAt": null
+    },
+    {
+      "id": "d336c303-03f5-4c59-9d79-8eb304bcd4de",
+      "title": "Complete AI Initiatives form",
+      "notes": "",
+      "tagId": "deloitte",
+      "dueDate": "2026-12-17",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": null,
+      "important": null,
+      "completed": true,
+      "createdAt": "2026-12-17T19:54:32.225Z",
+      "completedAt": "2026-12-17T19:54:36.739Z"
     }
   ]
 }
