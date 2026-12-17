@@ -1183,6 +1183,24 @@
       "completed": false,
       "createdAt": "2026-12-17T19:53:21.232Z",
       "completedAt": null
+    },
+    {
+      "id": "e195faf1-b139-4c54-afe0-e5fbc133fa9b",
+      "title": "Complete Impact Statement",
+      "notes": "",
+      "tagId": "deloitte",
+      "dueDate": "2026-12-20",
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": true,
+      "important": true,
+      "completed": false,
+      "createdAt": "2026-12-17T19:54:10.935Z",
+      "completedAt": null
     }
   ]
 }
