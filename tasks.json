@@ -1143,24 +1143,6 @@
       "completedAt": "2026-12-15T07:06:07.404Z"
     },
     {
-      "id": "b2d7cb79-ed11-42aa-9088-c3d4280f8b29",
-      "title": "fill the ai form - EDJ",
-      "notes": "",
-      "tagId": "deloitte",
-      "dueDate": "2026-12-15",
-      "recurrence": null,
-      "lastCompletedDate": null,
-      "completedSlots": null,
-      "isFollowUp": false,
-      "followUpComments": [],
-      "completionComment": null,
-      "urgent": null,
-      "important": null,
-      "completed": false,
-      "createdAt": "2026-12-15T15:33:10.022Z",
-      "completedAt": null
-    },
-    {
       "id": "7d455023-12ad-4efc-a5ef-e1c3c999be05",
       "title": "Update bi Weekly Leadership Status",
       "notes": "update the status",
