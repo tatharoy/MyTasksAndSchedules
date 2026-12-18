@@ -1216,9 +1216,9 @@
       "completionComment": null,
       "urgent": null,
       "important": null,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-18T19:54:43.641Z",
-      "completedAt": null
+      "completedAt": "2026-12-18T19:55:03.396Z"
     }
   ]
 }
