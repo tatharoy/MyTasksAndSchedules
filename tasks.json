@@ -1219,6 +1219,24 @@
       "completed": true,
       "createdAt": "2026-12-18T19:54:43.641Z",
       "completedAt": "2026-12-18T19:55:03.396Z"
+    },
+    {
+      "id": "a504d958-9fa8-46df-93a4-28d7b9cff74d",
+      "title": "put a curtain in my office room",
+      "notes": "",
+      "tagId": "personal",
+      "dueDate": null,
+      "recurrence": null,
+      "lastCompletedDate": null,
+      "completedSlots": null,
+      "isFollowUp": false,
+      "followUpComments": [],
+      "completionComment": null,
+      "urgent": false,
+      "important": true,
+      "completed": false,
+      "createdAt": "2026-12-18T20:06:07.054Z",
+      "completedAt": null
     }
   ]
 }
